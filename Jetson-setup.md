@@ -26,7 +26,7 @@ IMPORTANT: Most likely you don't want to install on-host packages, so feel free 
 Now when we have Jetson running with all basic drivers and libraries, we want to get SDK for ZED Camera and setup environment to use with our application (YOLO detector in PyTorch/TensorRT, NumPy and, some libraries for UART communication etc.).
 
 ### ZED Setup
-ZED has dedicated installer for Jetson. Just make sure you get the right version. As CUDA and cuDNN are already setup, you don't have to worry about them. Make sure you install python bindings during ZED installation. This installation is quite simple.
+ZED has dedicated installer for Jetson. You can storm to [ZED SDK download page](https://www.stereolabs.com/developers/release/) and install the version suiting your JetPack. Just make sure you get the right version. As CUDA and cuDNN are already setup, you don't have to worry about them. Make sure you install python bindings during ZED installation. This installation is quite simple.
 
 ### Monitoring and control tools
 You might want to install tools such as [Jetson Stats](https://github.com/rbonghi/jetson_stats). This suite allows to control the board CPU, GPU, MEM, Power profile, Fan etc. in very convenient way.

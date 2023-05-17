@@ -4,6 +4,8 @@ Services using _systemd_ are perfect for a scenario where you want your script t
 ## Disclaimer
 There is a ton of resources on writing systemd services. It's easy to find how to menage systemd service (setup/run/monitor etc.), therefore this info is not included on this page. The purpose of this page is to show the path where to look for some startup scrits lunching and what to think about when preparing those services for our use case.
 
+REFER TO [THIS THREAD](https://forums.developer.nvidia.com/t/how-to-run-a-script-on-boot/108411/4) ON SETUP. It is not necessary to create new user for specific service, as you can run into issues with python libs, but overall tutorial is really easy to follow and descriptive.
+
 ## Executing script on boot for Jetson
 For autonomous robot, we want it to start working right when its brain (Jetson) gets a power. This way we can drop robot in water, turn it on and watch the magic happen. System service will fire just at the moment when the system is ready to perform. [auto_recorder.service](https://github.com/knr-auv/zed-utils/blob/main/auto_recorder.service) is a great example of such a service. With [svo_auto_recorder.py](https://github.com/knr-auv/zed-utils/blob/main/svo_auto_recorder.py) Python script we record ZED camera footage. Running it in auto_recorder.service enables us to drop the robot straight into the pool and enjoy the recorded footage when we fish the robot out and connect external PC to Jetson to download files. We obviously can use such service with more advanced script, performing whole mission at the competition. 
 

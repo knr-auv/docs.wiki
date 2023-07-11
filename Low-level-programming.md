@@ -27,7 +27,7 @@ If that is not the case please make sure that CMake binary directory is added to
 
 ## Project generator 
 CMake is supporting various generators. Generator is responsible for writing the input files for a native build system. Please see supported build systems [here](https://cmake.org/cmake/help/latest/manual/cmake-generators.7.html#cmake-generators).
-Feel free to use whatever generator you want. For this tutorial I will use Ninja, lot of people are using Make though.
+Feel free to use whatever generator you want. For this tutorial I will use Ninja. Lot of people are using Make though.
 ### Ninja installation
 - [Download](https://github.com/ninja-build/ninja/releases) Ninja binary. 
 - Add directory with Ninja executable to path.

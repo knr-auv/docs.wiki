@@ -5,9 +5,8 @@ This manual is intended to provide reader with the essential knowledge needed to
 1. [Requirements](#Requirements)
     - [CMake](#CMake)
     - [Project generator](#Project-generator)
-2. [Example2](#example2)
-3. [Third Example](#third-example)
-4. [Fourth Example](#fourth-examplehttpwwwfourthexamplecom)
+    - [Compiler](#Compiler)
+
 
 # Requirements
 To follow further instructions you will need to download and set up software packages listed below. 
@@ -33,4 +32,20 @@ Feel free to use whatever generator you want. For this tutorial I will use Ninja
 - [Download](https://github.com/ninja-build/ninja/releases) Ninja binary. 
 - Add directory with Ninja executable to path.
 In console type 'ninja'. If done correctly you should see some meaningful output.
+
+## Compiler
+Compiler is a program that translates code written in one programming language into language that computer can execute. Depending on target system architecture you will need to use different compilers. Despite selecting suitable compiler for target architecture you can choose between different versions.
+
+### ARM embeded C/C++ compiler
+This compiler is used to compile code for ARM Cortex-M devices (especially microcontrolers from STM32 series, however there is a lot of Cortex-M devices). The installer can be downloaded from [this](https://developer.arm.com/downloads/-/gnu-rm) website. There is no need to add binary directory to path during installation.
+To verify installation perform following steps:
+- Open console and navigate to installation directory. Default for latest version is: 'C:\Program Files (x86)\GNU Arm Embedded Toolchain\10 2021.10'
+- Go to 'bin' directory
+- Type in console: 'arm-none-eabi-c++.exe'. If output is something like 'no input files' you are good to go.
+- Check GDB is working. Type ' arm-none-eabi-gdb.exe'. GDB console should launch. If this is not the case read console output and try to install missing packages.
+
+### C/C++ compiler for Windows
+In order to learn basics of CMake the MSVC compiler will be used. You can install it by installing Visual Studio and selecting C/C++ extension.
+To check if it work open developer powershell and type: 'cl'. You should see some meaningfull output.
+
 

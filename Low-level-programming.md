@@ -4,6 +4,7 @@ This manual is intended to provide reader with the essential knowledge needed to
 # Table of Contents
 1. [Requirements](#Requirements)
     - [CMake](#CMake)
+    - [Project generator](#Project-generator)
 2. [Example2](#example2)
 3. [Third Example](#third-example)
 4. [Fourth Example](#fourth-examplehttpwwwfourthexamplecom)
@@ -24,3 +25,12 @@ To check if installation was done properly type 'cmake' in terminal. You should 
 <img src="https://github.com/knr-auv/docs/assets/61606536/d1aaedd1-23f2-4e08-af90-b28a7c65234f" width="500"/>
 
 If that is not the case please make sure that CMake binary directory is added to path.
+
+## Project generator 
+CMake is supporting various generators. Generator is responsible for writing the input files for a native build system. Please see supported build systems [here](https://cmake.org/cmake/help/latest/manual/cmake-generators.7.html#cmake-generators).
+Feel free to use whatever generator you want. For this tutorial I will use Ninja, lot of people are using Make though.
+### Ninja installation
+- [Download](https://github.com/ninja-build/ninja/releases) Ninja binary. 
+- Add directory with Ninja executable to path.
+In console type 'ninja'. If done correctly you should see some meaningful output.
+

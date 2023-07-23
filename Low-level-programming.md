@@ -6,7 +6,7 @@ This manual is intended to provide reader with the essential knowledge needed to
     - [CMake](#CMake)
     - [Project generator](#Project-generator)
     - [Compiler](#Compiler)
-
+2. [CMake basics](#CMake-basics)
 
 # Requirements
 To follow further instructions you will need to download and set up software packages listed below. 
@@ -48,4 +48,12 @@ To verify installation perform following steps:
 In order to learn basics of CMake the MSVC compiler will be used. You can install it by installing Visual Studio and selecting C/C++ extension.
 To check if it work open developer powershell and type: 'cl'. You should see some meaningfull output.
 
+# CMake basics
+Please find sample project attached.
 
+[CMakeBasic.zip](https://github.com/knr-auv/docs/files/12138404/CMakeBasic.zip)
+
+The most important thing is to know the following:
+- how to set and read a cmake variable
+- how to add source file to project
+- how to include external library
